@@ -1,0 +1,16 @@
+[project]
+name = "it-ops-healthcheck"
+version = "0.1.0"
+description = "CLI portfolio project to validate IT inventories from operations and security criteria."
+requires-python = ">=3.10"
+authors = [{ name = "Portfolio project" }]
+readme = "README.md"
+
+[project.scripts]
+it-ops-healthcheck = "it_ops_healthcheck.__main__:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
