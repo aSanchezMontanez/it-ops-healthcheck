@@ -1,0 +1,40 @@
+{
+  "assets": [
+    {
+      "name": "api-01",
+      "environment": "prod",
+      "segment": "dmz",
+      "criticality": "high",
+      "services": [
+        {
+          "name": "api",
+          "port": 443,
+          "protocol": "https",
+          "public": true,
+          "auth_required": true,
+          "tls_required": true,
+          "stores_data": false,
+          "backup_required": false
+        }
+      ]
+    },
+    {
+      "name": "db-01",
+      "environment": "prod",
+      "segment": "private-db",
+      "criticality": "critical",
+      "services": [
+        {
+          "name": "postgres",
+          "port": 5432,
+          "protocol": "postgresql",
+          "public": false,
+          "auth_required": true,
+          "tls_required": true,
+          "stores_data": true,
+          "backup_required": true
+        }
+      ]
+    }
+  ]
+}
